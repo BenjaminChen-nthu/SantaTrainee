@@ -1,0 +1,85 @@
+{
+  "skill_rules": {
+    "duration_sec": 10.0,
+    "cooldown_sec": 15.0,
+    "initial_cooldown_sec": 15.0,
+    "mega_bag_capacity": 40,
+    "magnet_radius_px": 280.0,
+    "carol_ring_speed_px_sec": 560.0,
+    "carol_ring_thickness_px": 68.0,
+    "carol_ring_max_radius_px": 1550.0,
+    "mega_bag_drop_cooldown_sec": 0.15,
+    "magnet_pull_speed": 620.0
+  },
+  "items": [
+    {
+      "id": "rudolph_nose",
+      "name": "魯道夫的紅鼻子探測器",
+      "type": "active",
+      "required_stars": 3,
+      "icon": "item_rudolph_nose",
+      "icon_grey": "item_rudolph_nose_grey",
+      "tree_x": 430,
+      "tree_y": 1560,
+      "description": "主動技能（持續 10 秒／冷卻 15 秒）：用魯道夫的閃亮紅鼻子當導航，空中立刻畫出禮物飛行預測線！從此煙囪指哪丟哪，告別丟歪的尷尬時刻！"
+    },
+    {
+      "id": "mega_gift_bag",
+      "name": "超大禮物袋",
+      "type": "passive",
+      "required_stars": 6,
+      "icon": "item_mega_gift_bag",
+      "icon_grey": "item_mega_gift_bag_grey",
+      "tree_x": 850,
+      "tree_y": 1310,
+      "description": "被動裝備（無冷卻，自動生效）：被精靈施了空間魔法的超級麻布袋！容量直衝 40 份，讓你一路連環空投絕不卡彈！"
+    },
+    {
+      "id": "guardian_bell",
+      "name": "守護鈴鐺",
+      "type": "active",
+      "required_stars": 9,
+      "icon": "item_guardian_bell",
+      "icon_grey": "item_guardian_bell_grey",
+      "tree_x": 450,
+      "tree_y": 1055,
+      "description": "主動技能（持續 10 秒／冷卻 15 秒）：叮叮噹一響，立刻出現音波護盾保護整個雪橇！期間所有障礙物都傷不到你半根寒毛，安心送禮物吧！"
+    },
+    {
+      "id": "magnet_sock",
+      "name": "聖誕磁力襪",
+      "type": "active",
+      "required_stars": 12,
+      "icon": "item_magnet_sock",
+      "icon_grey": "item_magnet_sock_grey",
+      "tree_x": 830,
+      "tree_y": 800,
+      "description": "主動技能（持續 10 秒／冷卻 15 秒）：小精靈偷偷縫進強力磁鐵的魔法長襪！丟出的禮物會在空中自己轉彎，乖乖鑽進附近的煙囪裡，這下想丟歪還真有點難！"
+    },
+    {
+      "id": "holy_carol",
+      "name": "聖歌",
+      "type": "active",
+      "required_stars": 15,
+      "icon": "item_holy_carol",
+      "icon_grey": "item_holy_carol_grey",
+      "tree_x": 480,
+      "tree_y": 545,
+      "description": "主動技能（一次性使用，冷卻 15 秒）：超震撼搖滾風聖誕主題曲！金色圓環光波從雪橇向外席捲整個夜空，把沿路所有飛行類障礙物通通摧毀！"
+    },
+    {
+      "id": "christmas_heart",
+      "name": "聖誕之星",
+      "type": "special",
+      "required_stars": 18,
+      "require_all_max_stars": true,
+      "no_circle_bg": true,
+      "hide_max_star_tag": true,
+      "icon": "item_christmas_star",
+      "icon_grey": "item_christmas_star_grey",
+      "tree_x": 640,
+      "tree_y": 104,
+      "description": "集滿全部星星、親手點亮聖誕樹頂端的「聖誕之星」吧！回到基地，聖誕老人與聖誕奶奶就會迫不及待把專屬雪橇牽出來，邀你開一場熱鬧的「雙人競速模式」！"
+    }
+  ]
+}
